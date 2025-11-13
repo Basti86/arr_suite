@@ -1,0 +1,10 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "ARR Suite",
+                "description": "Configure Sonarr, Radarr, Jellyseerr, SABnzbd endpoints."
+            }
+        }
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "domain": "arr_suite",
+    "name": "ARR Suite Monitor",
+    "version": "0.1.0",
+    "config_flow": true,
+    "documentation": "https://example.com/arr_suite_docs",
+    "requirements": [],
+    "codeowners": [
+        "@Basti86"
+    ],
+    "iot_class": "cloud_polling",
+    "loggers": [
+        "custom_components.arr_suite"
+    ]
+}

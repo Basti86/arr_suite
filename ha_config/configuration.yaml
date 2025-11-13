@@ -1,0 +1,12 @@
+homeassistant:
+  name: DevContainer HA
+  unit_system: metric
+  country: DE
+  time_zone: Europe/Berlin
+  allowlist_external_dirs:
+    - /workspaces
+
+logger:
+  default: warning
+  logs:
+    custom_components.mediarr_sensor: debug

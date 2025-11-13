@@ -1,0 +1,16 @@
+pause_downloads:
+  name: Pause SABnzbd downloads
+  description: Pause all SABnzbd downloads controlled by ARR Suite.
+
+resume_downloads:
+  name: Resume SABnzbd downloads
+  description: Resume all SABnzbd downloads controlled by ARR Suite.
+
+set_speed_limit:
+  name: Set SABnzbd speed limit
+  description: Set global SABnzbd download speed limit.
+  fields:
+    speed:
+      name: Speed
+      description: "Speed limit (e.g. 400, '400K', '5M', 0 for unlimited)."
+      example: "400K"
